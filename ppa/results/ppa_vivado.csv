@@ -1,0 +1,4 @@
+config,part,tool,clock_ns,wns_ns,wpws_ns,fmax_mhz,lut,lutram,ff,carry,bram,dsp,dyn_power_w,static_power_w
+mgs_w1920,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,-0.206,0.708,369.5,805,23,1020,63,3,2,0.06,0.592
+mgs_w256,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,-0.138,0.718,379.1,923,215,1029,60,0,2,0.091,0.592
+mgs_w640,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,-0.208,0.708,369.3,771,23,1002,63,3,2,0.078,0.592

@@ -1,0 +1,4 @@
+config,part,tool,clock_ns,alm,ff,ram_blocks,ram_bits,dsp,fmax_mhz,restricted_fmax_mhz
+mgs_w1920,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,2.5,733,1485,6,92064,1,237.76,237.76
+mgs_w256,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,2.5,653,1429,3,12192,1,278.47,252.21
+mgs_w640,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,2.5,705,1442,3,30624,1,275.71,252.21

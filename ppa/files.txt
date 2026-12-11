@@ -1,0 +1,8 @@
+rtl/line_buffer_3x3.v
+rtl/median3x3_core.v
+rtl/median3x3.v
+rtl/gaussian3x3_core.v
+rtl/gaussian3x3.v
+rtl/sobel3x3_core.v
+rtl/sobel3x3.v
+rtl/filter_pipeline.v
